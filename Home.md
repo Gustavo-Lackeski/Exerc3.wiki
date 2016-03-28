@@ -1,0 +1,1 @@
+O encapsulamento permitiu que a manipulação das variáveis e a escrita da mensagem de hora fossem feitas pela própria classe, protegendo-a de mau uso por outras classes. Além disso, o usuários dessa classe não precisam conhecer detalhes de seu funcionamento interno
